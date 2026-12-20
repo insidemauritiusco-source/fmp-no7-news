@@ -1,5 +1,86 @@
 {
-  "updated_at": "2026-12-20T20:09:08.819915+00:00",
-  "items": [],
+  "updated_at": "2026-12-20T23:40:32.307114+00:00",
+  "items": [
+    {
+      "title": "Montagne du Pouce – Un ressortissant français secouru par hélicoptère",
+      "source_url": "https://www.lemauricien.com/actualites/faits-divers/montagne-du-pouce-un-ressortissant-francais-secouru-par-helicoptere/726234/",
+      "publisher": "Le Mauricien",
+      "date": "Sun, 20 Dec 2026 18:26:57 +0000",
+      "note": "Titre externe. Consulter la source pour les détails.",
+      "status": "pending_review"
+    },
+    {
+      "title": "Technologie — Internet à haut débit par satellite",
+      "source_url": "https://www.lemauricien.com/actualites/societe/technologie-internet-a-haut-debit-par-satellite/726212/",
+      "publisher": "Le Mauricien",
+      "date": "Sun, 20 Dec 2026 16:00:00 +0000",
+      "note": "Titre externe. Consulter la source pour les détails.",
+      "status": "pending_review"
+    },
+    {
+      "title": "RELIGION — Diocèse de Port-Louis : La relique de Saint François d’Assise exposée du 23 décembre au 10 janvier",
+      "source_url": "https://www.lemauricien.com/actualites/societe/religion-diocese-de-port-louis-la-relique-de-saint-francois-dassise-exposee-du-23-decembre-au-10-janvier/726144/",
+      "publisher": "Le Mauricien",
+      "date": "Sun, 20 Dec 2026 15:00:00 +0000",
+      "note": "Titre externe. Consulter la source pour les détails.",
+      "status": "pending_review"
+    },
+    {
+      "title": "Littérature — “Sirpriz – Unexpectations – Coups de théâtre” — Uteem : « La Collection Maurice consacre le KM au même titre que l’anglais et le français »",
+      "source_url": "https://www.lemauricien.com/le-mauricien/litterature-sirpriz-unexpectations-coups-de-theatre-uteem-la-collection-maurice-consacre-le-km-au-meme-titre-que-l/726044/",
+      "publisher": "Le Mauricien",
+      "date": "Sun, 20 Dec 2026 14:00:00 +0000",
+      "note": "Titre externe. Consulter la source pour les détails.",
+      "status": "pending_review"
+    },
+    {
+      "title": "Société : Pour la gen Z, les rencards coûteraient trop cher",
+      "source_url": "https://www.lemauricien.com/actualites/societe/societe-pour-la-gen-z-les-rencards-couteraient-trop-cher/725764/",
+      "publisher": "Le Mauricien",
+      "date": "Sun, 20 Dec 2026 13:00:00 +0000",
+      "note": "Titre externe. Consulter la source pour les détails.",
+      "status": "pending_review"
+    },
+    {
+      "title": "Dans la hotte du Père Noël : Place aux souhaits et autres vœux des jeunes",
+      "source_url": "https://www.lemauricien.com/le-mauricien/dans-la-hotte-du-pere-noel-place-aux-souhaits-et-autres-oeux-des-jeunes/725641/",
+      "publisher": "Le Mauricien",
+      "date": "Sun, 20 Dec 2026 12:00:00 +0000",
+      "note": "Titre externe. Consulter la source pour les détails.",
+      "status": "pending_review"
+    },
+    {
+      "title": "Ranjiv Woochit, ministre des Adminstrations régionales : « Nous ne reportons pas les élections indéfiniment »",
+      "source_url": "https://www.lemauricien.com/actualites/politique/ranjiv-woochit-ministre-des-adminstrations-regionales-nous-ne-reportons-pas-les-elections-indefiniment/726190/",
+      "publisher": "Le Mauricien",
+      "date": "Sun, 20 Dec 2026 11:30:00 +0000",
+      "note": "Titre externe. Consulter la source pour les détails.",
+      "status": "pending_review"
+    },
+    {
+      "title": "Garder la tête froide au bureau malgré la chaleur",
+      "source_url": "https://www.lemauricien.com/actualites/magazine/garder-la-tete-froide-au-bureau-malgre-la-chaleur/725617/",
+      "publisher": "Le Mauricien",
+      "date": "Sun, 20 Dec 2026 11:00:00 +0000",
+      "note": "Titre externe. Consulter la source pour les détails.",
+      "status": "pending_review"
+    },
+    {
+      "title": "Chetan Baboolall, leader de l’opposition : « The Government is afraid of the verdict of the Villagers »",
+      "source_url": "https://www.lemauricien.com/le-mauricien/chetan-baboolall-leader-de-lopposition-the-government-is-afraid-of-the-verdict-of-the-villagers/726187/",
+      "publisher": "Le Mauricien",
+      "date": "Sun, 20 Dec 2026 10:30:00 +0000",
+      "note": "Titre externe. Consulter la source pour les détails.",
+      "status": "pending_review"
+    },
+    {
+      "title": "Jin Fei : À l’approche des fêtes, les Mauriciens partent à la découverte du China Mall",
+      "source_url": "https://www.lemauricien.com/actualites/magazine/jin-fei-a-lapproche-des-fetes-les-mauriciens-partent-a-la-decouverte-du-china-mall/725615/",
+      "publisher": "Le Mauricien",
+      "date": "Sun, 20 Dec 2026 10:00:00 +0000",
+      "note": "Titre externe. Consulter la source pour les détails.",
+      "status": "pending_review"
+    }
+  ],
   "errors": []
 }
