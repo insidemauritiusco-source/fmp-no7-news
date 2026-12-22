@@ -1,54 +1,6 @@
 {
-  "updated_at": "2026-12-22T11:44:34.188065+00:00",
+  "updated_at": "2026-12-22T19:25:52.472798+00:00",
   "items": [
-    {
-      "title": "Montagne du Pouce – Un ressortissant français secouru par hélicoptère",
-      "source_url": "https://www.lemauricien.com/actualites/faits-divers/montagne-du-pouce-un-ressortissant-francais-secouru-par-helicoptere/726234/",
-      "publisher": "Le Mauricien",
-      "date": "Sun, 20 Dec 2026 18:26:57 +0000",
-      "note": "Titre externe. Consulter la source pour les détails.",
-      "status": "pending_review"
-    },
-    {
-      "title": "Technologie — Internet à haut débit par satellite",
-      "source_url": "https://www.lemauricien.com/actualites/societe/technologie-internet-a-haut-debit-par-satellite/726212/",
-      "publisher": "Le Mauricien",
-      "date": "Sun, 20 Dec 2026 16:00:00 +0000",
-      "note": "Titre externe. Consulter la source pour les détails.",
-      "status": "pending_review"
-    },
-    {
-      "title": "RELIGION — Diocèse de Port-Louis : La relique de Saint François d’Assise exposée du 23 décembre au 10 janvier",
-      "source_url": "https://www.lemauricien.com/actualites/societe/religion-diocese-de-port-louis-la-relique-de-saint-francois-dassise-exposee-du-23-decembre-au-10-janvier/726144/",
-      "publisher": "Le Mauricien",
-      "date": "Sun, 20 Dec 2026 15:00:00 +0000",
-      "note": "Titre externe. Consulter la source pour les détails.",
-      "status": "pending_review"
-    },
-    {
-      "title": "Littérature — “Sirpriz – Unexpectations – Coups de théâtre” — Uteem : « La Collection Maurice consacre le KM au même titre que l’anglais et le français »",
-      "source_url": "https://www.lemauricien.com/le-mauricien/litterature-sirpriz-unexpectations-coups-de-theatre-uteem-la-collection-maurice-consacre-le-km-au-meme-titre-que-l/726044/",
-      "publisher": "Le Mauricien",
-      "date": "Sun, 20 Dec 2026 14:00:00 +0000",
-      "note": "Titre externe. Consulter la source pour les détails.",
-      "status": "pending_review"
-    },
-    {
-      "title": "Société : Pour la gen Z, les rencards coûteraient trop cher",
-      "source_url": "https://www.lemauricien.com/actualites/societe/societe-pour-la-gen-z-les-rencards-couteraient-trop-cher/725764/",
-      "publisher": "Le Mauricien",
-      "date": "Sun, 20 Dec 2026 13:00:00 +0000",
-      "note": "Titre externe. Consulter la source pour les détails.",
-      "status": "pending_review"
-    },
-    {
-      "title": "Dans la hotte du Père Noël : Place aux souhaits et autres vœux des jeunes",
-      "source_url": "https://www.lemauricien.com/le-mauricien/dans-la-hotte-du-pere-noel-place-aux-souhaits-et-autres-oeux-des-jeunes/725641/",
-      "publisher": "Le Mauricien",
-      "date": "Sun, 20 Dec 2026 12:00:00 +0000",
-      "note": "Titre externe. Consulter la source pour les détails.",
-      "status": "pending_review"
-    },
     {
       "title": "Manchester United : un Noël en enfer",
       "source_url": "https://www.lemauricien.com/sports/manchester-united-un-noel-en-enfer/726353/",
@@ -206,6 +158,14 @@
       "source_url": "https://www.lemauricien.com/actualites/societe/autobus-electriques-le-gm-veut-accelerer-la-transition/726320/",
       "publisher": "Le Mauricien",
       "date": "Tue, 22 Dec 2026 06:00:00 +0000",
+      "note": "Titre externe. Consulter la source pour les détails.",
+      "status": "pending_review"
+    },
+    {
+      "title": "Tradition de Noël — Samedi : Le groupe ABC reçoit 125 enfants issus de milieux défavorisés",
+      "source_url": "https://www.lemauricien.com/actualites/societe/tradition-de-noel-samedi-le-groupe-abc-recoit-125-enfants-issus-de-milieux-defavorises/726373/",
+      "publisher": "Le Mauricien",
+      "date": "Tue, 22 Dec 2026 12:00:00 +0000",
       "note": "Titre externe. Consulter la source pour les détails.",
       "status": "pending_review"
     }
